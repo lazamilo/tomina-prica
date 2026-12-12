@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tomina priča • Restoran u Pečenjevcu</title>
+  <meta name="description" content="Restoran Tomina priča u Pečenjevcu, rodnom mestu Tome Zdravkovića. Leskovački roštilj, domaća kuhinja, muzika uživo i proslave. Rezervacije: 062 799 300." />
+  <meta name="robots" content="noindex" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Barlow+Condensed:wght@500;600&family=Barlow:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Floating nav -->
+  <header class="nav">
+    <a class="nav__logo" href="#top">Tomina priča</a>
+    <nav class="nav__links" aria-label="Glavna navigacija">
+      <a href="#jelovnik">Jelovnik</a>
+      <a href="#toma">Toma</a>
+      <a href="#muzika">Muzika</a>
+      <a href="#lokacija">Lokacija</a>
+    </nav>
+    <a class="btn btn--yellow nav__cta" href="tel:+38162799300">Rezerviši <span class="arrow">→</span></a>
+    <button class="nav__burger" aria-label="Otvori meni" aria-expanded="false"><span></span><span></span></button>
+  </header>
+  <div class="sheet" aria-hidden="true">
+    <a href="#jelovnik">Jelovnik</a>
+    <a href="#toma">Toma</a>
+    <a href="#muzika">Muzika</a>
+    <a href="#lokacija">Lokacija</a>
+    <a class="btn btn--yellow" href="tel:+38162799300">Rezerviši sto · 062 799 300</a>
+  </div>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <img class="hero__bg" src="assets/img/v4/daska-velika.jpg" alt="Velika daska sa leskovačkim roštiljem, ćevapima i prilozima" />
+      <div class="hero__shade"></div>
+      <div class="hero__content">
+        <h1 class="display hero__title"><span class="line"><span>Ukusi koji</span></span><span class="line"><span>pričaju priču</span></span></h1>
+        <p class="cond hero__sub">Domaća kuhinja, leskovački roštilj i pesma od meraka.<br />U Pečenjevcu, rodnom mestu Tome Zdravkovića.</p>
+        <a class="btn btn--light" href="tel:+38162799300">Rezerviši sto</a>
+      </div>
+      <a class="badge" href="#toma" aria-label="Priča o Tomi Zdravkoviću">
+        <svg viewBox="0 0 200 200" class="badge__ring" aria-hidden="true">
+          <defs><path id="circle" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0" /></defs>
+          <text><textPath href="#circle">Pečenjevce · Rodno mesto Tome Zdravkovića · </textPath></text>
+        </svg>
+        <img src="assets/img/v4/toma-portret.jpg" alt="Toma Zdravković" />
+      </a>
+    </section>
+
+    <!-- Welcome -->
+    <section class="welcome">
+      <div class="welcome__side">
+        <figure class="welcome__pic"><img src="assets/img/v4/vino-toma.jpg" alt="Boca vina sa etiketom Tome Zdravkovića na postavljenom stolu" /></figure>
+      </div>
+      <div class="welcome__main">
+        <h2 class="display h-lg" data-up>Domaća jela, spremljena po starom receptu i sa mnogo ljubavi.</h2>
+        <p class="cond lead" data-up>Bilo da dolazite sa prijateljima, poslovnim partnerima ili sa dragom osobom koju želite da prijatno iznenadite, jedno je sigurno: Tomina priča nikoga neće ostaviti ravnodušnim. Svakog dana kuvana jela, leskovački roštilj, riba i doručak za ranoranioce.</p>
+        <a class="btn btn--outline" href="#toma" data-up>Naša priča</a>
+      </div>
+    </section>
+
+    <!-- Photo strip -->
+    <section class="strip" aria-label="Fotografije iz restorana">
+      <div class="strip__track">
+        <img src="assets/img/v4/cevapi.jpg" alt="Leskovački ćevapi" />
+        <img src="assets/img/v4/sala-toma-2.jpg" alt="Sala sa fotografijama Tome Zdravkovića" />
+        <img src="assets/img/v4/kuvano-3.jpg" alt="Kuvano jelo u glinenoj posudi" />
+        <img src="assets/img/v4/gurmanska.jpg" alt="Gurmanska pljeskavica sa kobasicama" />
+        <img src="assets/img/v4/toma-crno-belo.jpg" alt="Stara crno-bela fotografija Tome Zdravkovića" />
+        <img src="assets/img/v4/daska-kobasice.jpg" alt="Daska sa kobasicama i salatama" />
+        <img src="assets/img/v4/povrce.jpg" alt="Grilovano povrće" />
+        <img src="assets/img/v4/ekipa-rostilj.jpg" alt="Naša ekipa za roštiljem" />
+        <img src="assets/img/v4/cevapi.jpg" alt="" aria-hidden="true" />
+        <img src="assets/img/v4/sala-toma-2.jpg" alt="" aria-hidden="true" />
+        <img src="assets/img/v4/kuvano-3.jpg" alt="" aria-hidden="true" />
+        <img src="assets/img/v4/gurmanska.jpg" alt="" aria-hidden="true" />
+        <img src="assets/img/v4/toma-crno-belo.jpg" alt="" aria-hidden="true" />
+        <img src="assets/img/v4/daska-kobasice.jpg" alt="" aria-hidden="true" />
+        <img src="assets/img/v4/povrce.jpg" alt="" aria-hidden="true" />
+        <img src="assets/img/v4/ekipa-rostilj.jpg" alt="" aria-hidden="true" />
+      </div>
+    </section>
+
+    <!-- Dishes (dark) -->
+    <section class="dishes" id="jelovnik">
+      <h2 class="display h-lg center" data-up>Jela zbog kojih<br />se gosti vraćaju.</h2>
+      <div class="cards">
+        <article class="card" data-up>
+          <h3 class="cond card__name">Leskovački ćevapi</h3>
+          <div class="card__pic"><img src="assets/img/v4/cevapi.jpg" alt="Leskovački ćevapi na tanjiru" /></div>
+          <div class="card__foot"><span class="cond">sa lukom i lepinjom</span><a href="tel:+38162799300" class="card__go" aria-label="Rezerviši">↗</a></div>
+        </article>
+        <article class="card" data-up>
+          <h3 class="cond card__name">Pljeskavica sa sirom</h3>
+          <div class="card__pic"><img src="assets/img/v4/pljeskavica-sir.jpg" alt="Pljeskavica sa sirom, kobasicama i salatom" /></div>
+          <div class="card__foot"><span class="cond">punjena, 200 g</span><a href="tel:+38162799300" class="card__go" aria-label="Rezerviši">↗</a></div>
+        </article>
+        <article class="card" data-up>
+          <h3 class="cond card__name">Kuvana jela</h3>
+          <div class="card__pic"><img src="assets/img/v4/kuvano-3.jpg" alt="Kuvano jelo sa mesom i povrćem u glinenoj posudi" /></div>
+          <div class="card__foot"><span class="cond">svakog dana</span><a href="tel:+38162799300" class="card__go" aria-label="Rezerviši">↗</a></div>
+        </article>
+        <article class="card" data-up>
+          <h3 class="cond card__name">Domaća kobasica</h3>
+          <div class="card__pic"><img src="assets/img/v4/kobasice.jpg" alt="Domaće kobasice sa urnebesom" /></div>
+          <div class="card__foot"><span class="cond">uz urnebes</span><a href="tel:+38162799300" class="card__go" aria-label="Rezerviši">↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Music + celebrations split -->
+    <section class="split" id="muzika">
+      <div class="split__left">
+        <h2 class="display h-md" data-up>Muzika uživo i proslave koje ne smete da propustite.</h2>
+        <figure class="split__thumb" data-up><img src="assets/img/v4/tabla-toma.jpg" alt="Tabla restorana sa likom Tome Zdravkovića iznad stola sa jelima" /></figure>
+        <p class="cond small" data-up>Rođendani, krštenja, slave, poslovni skupovi i manifestacije. Mi smo tu da vaše slavlje učinimo posebnim.</p>
+        <a class="btn btn--outline btn--sm" href="mailto:tominaprica@gmail.com" data-up>Pišite nam</a>
+      </div>
+      <div class="split__right">
+        <img class="split__bg" src="assets/img/v4/toma-crno-belo.jpg" alt="Toma Zdravković na staroj crno-beloj fotografiji" />
+        <div class="split__shade"></div>
+        <div class="split__content">
+          <p class="cond split__date" data-status>Muzika uživo svako veče</p>
+          <h3 class="display h-md">Tomine pesme<br />svako veče</h3>
+          <p class="cond small">Kafana bez pesme je duša bez glasa. Starogradska i Tomine pesme, uz orkestar.</p>
+          <div class="split__tags">
+          <div class="chips">
+            <span class="chip">Radnim danima od 20.30</span>
+            <span class="chip">Vikendom od 21.00</span>
+          </div>
+          <div class="split__actions">
+            <span class="chip chip--line">Petak i subota: rezervacija obavezna</span>
+            <a class="btn btn--yellow btn--sm" href="tel:+38162799300">Rezerviši mesto</a>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature dishes + full menu -->
+    <section class="signature">
+      <div class="signature__intro">
+        <h2 class="display h-md" data-up>Specijaliteti<br />za svaki sto.</h2>
+        <p class="cond small" data-up>Od daske za celo društvo do tople čorbe u glinenoj posudi. Ponuda se menja po sezoni, pitajte konobara šta je danas na ognjištu.</p>
+        <a class="btn btn--outline btn--sm" href="#karta" data-up>Ceo jelovnik</a>
+      </div>
+      <div class="signature__grid">
+        <figure class="sig" data-up><div class="sig__pic"><img src="assets/img/v4/daska-pomfrit.jpg" alt="Daska sa mesom i pomfritom" /></div><figcaption class="cond"><span>Mešano meso na dasci</span><span>za društvo</span></figcaption></figure>
+        <figure class="sig" data-up><div class="sig__pic"><img src="assets/img/v4/gurmanska.jpg" alt="Gurmanska pljeskavica sa kobasicama i sirom" /></div><figcaption class="cond"><span>Gurmanska pljeskavica</span><span>domaća</span></figcaption></figure>
+        <figure class="sig" data-up><div class="sig__pic"><img src="assets/img/v4/corba.jpg" alt="Čorba u glinenoj posudi na salveti sa likom Tome" /></div><figcaption class="cond"><span>Domaća čorba</span><span>u glinenoj posudi</span></figcaption></figure>
+        <figure class="sig" data-up><div class="sig__pic"><img src="assets/img/v4/piletina-2.jpg" alt="Pohovana piletina sa pomfritom i salatom" /></div><figcaption class="cond"><span>Pohovana piletina</span><span>200 g</span></figcaption></figure>
+      </div>
+
+      <div class="carte" id="karta" data-up>
+        <div class="tabs" role="tablist">
+          <button class="display" role="tab" aria-selected="true" data-tab="rostilj">Roštilj</button>
+          <button class="display" role="tab" aria-selected="false" data-tab="kuhinja">Kuhinja</button>
+          <button class="display" role="tab" aria-selected="false" data-tab="predjela">Predjela</button>
+          <button class="display" role="tab" aria-selected="false" data-tab="pica">Piće</button>
+        </div>
+        <div class="panel is-active" data-panel="rostilj" role="tabpanel"><ul>
+          <li><span>Leskovački ćevapi</span><i></i><em>sa lukom</em></li>
+          <li><span>Punjena pljeskavica</span><i></i><em>200 g</em></li>
+          <li><span>Gurmanska pljeskavica</span><i></i><em>domaća</em></li>
+          <li><span>Domaća kobasica</span><i></i><em>sa senfom</em></li>
+          <li><span>Mešano meso</span><i></i><em>na dasci</em></li>
+          <li><span>Riba sa žara</span><i></i><em>sa limunom</em></li>
+        </ul></div>
+        <div class="panel" data-panel="kuhinja" role="tabpanel"><ul>
+          <li><span>Kuvana jela</span><i></i><em>svakog dana</em></li>
+          <li><span>Prase pečenje</span><i></i><em>specijalitet kuće</em></li>
+          <li><span>Pohovana piletina</span><i></i><em>200 g</em></li>
+          <li><span>Pohovana zdenka</span><i></i><em>toplo predjelo</em></li>
+          <li><span>Pohovani kačkavalj</span><i></i><em>toplo predjelo</em></li>
+          <li><span>Punjene pečurke</span><i></i><em>toplo predjelo</em></li>
+          <li><span>Doručak i omleti</span><i></i><em>za ranoranioce</em></li>
+        </ul></div>
+        <div class="panel" data-panel="predjela" role="tabpanel"><ul>
+          <li><span>Kulen, suvi vrat, pečenica</span><i></i><em>hladno predjelo</em></li>
+          <li><span>Čajna i šunka</span><i></i><em>hladno predjelo</em></li>
+          <li><span>Kravlji, ovčiji i kozji sir</span><i></i><em>domaći</em></li>
+          <li><span>Urnebes</span><i></i><em>ljut, domaći</em></li>
+          <li><span>Šopska salata</span><i></i><em>sezonska</em></li>
+          <li><span>Bašta, vitaminska, kupus</span><i></i><em>salate</em></li>
+          <li><span>Domaća lepinja i projica</span><i></i><em>hleb i pecivo</em></li>
+        </ul></div>
+        <div class="panel" data-panel="pica" role="tabpanel"><ul>
+          <li><span>Domaća rakija</span><i></i><em>šljiva</em></li>
+          <li><span>Domaća viljamovka i dunja</span><i></i><em>domaće</em></li>
+          <li><span>Lincura, vinjak, stomaklija</span><i></i><em>žestoko</em></li>
+          <li><span>Smederevka i Medveđa krv</span><i></i><em>vino</em></li>
+          <li><span>Rubin Stari grad</span><i></i><em>vino</em></li>
+          <li><span>Niško, Tuborg, Amstel</span><i></i><em>pivo</em></li>
+          <li><span>Sangrija</span><i></i><em>leto</em></li>
+        </ul></div>
+      </div>
+    </section>
+
+    <!-- Toma story -->
+    <section class="toma" id="toma">
+      <div class="toma__text">
+        <h2 class="display h-lg" data-up>Pečenjevce,<br />centar sveta.</h2>
+        <p class="cond lead" data-up>Na sedam kilometara od Leskovca, na putu ka Nišu, rodio se Toma Zdravković, jedan od najvećih kafanskih pevača i boema. Za nas je Pečenjevce centar sveta, jer u našu kafanu dolaze ljudi iz celog sveta.</p>
+        <p class="cond lead" data-up>Zidovi su puni njegovih fotografija, a vino nosi njegov lik. Renovirali smo sve, ali duša je ostala stara: za rane i radosti, za pesmu od meraka.</p>
+        <a class="btn btn--outline" href="https://www.instagram.com/restoran_tominaprica/" target="_blank" rel="noopener" data-up>Pratite nas na Instagramu</a>
+      </div>
+      <div class="toma__collage">
+        <figure class="tc tc--a"><img src="assets/img/sala-toma.jpg" alt="Renovirana sala sa zidom punim fotografija Tome Zdravkovića" /></figure>
+        <figure class="tc tc--b"><img src="assets/img/v4/toma-crno-belo.jpg" alt="Mladi Toma Zdravković na crno-beloj fotografiji" /></figure>
+        <figure class="tc tc--c"><img src="assets/img/nagrade.jpg" alt="Diplome i pehar ispred zida sa Tominim fotografijama" /></figure>
+        <figure class="tc tc--d"><img src="assets/img/v4/vino-toma.jpg" alt="Vino sa etiketom Tome Zdravkovića" /></figure>
+      </div>
+    </section>
+
+    <!-- Quotes over photo -->
+    <section class="quotes">
+      <img class="quotes__bg" src="assets/img/v4/daska-kobasice.jpg" alt="" aria-hidden="true" />
+      <div class="quotes__shade"></div>
+      <blockquote class="q q--pink">
+        <p class="display">Novac potrošen u kafani je novac uložen u sećanja.</p>
+        <footer class="cond">Iz našeg jelovnika</footer>
+      </blockquote>
+      <blockquote class="q q--blue">
+        <p class="display">Uzalud je potrošen svaki dan ako ga nismo posvetili onima koje volimo.</p>
+        <footer class="cond">Kućno pravilo</footer>
+      </blockquote>
+      <blockquote class="q q--lime">
+        <p class="display">Kafana bez pesme je duša bez glasa.</p>
+        <footer class="cond">Zato se kod nas peva svako veče</footer>
+      </blockquote>
+    </section>
+
+    <!-- Location -->
+    <section class="where" id="lokacija">
+      <div class="where__text">
+        <h2 class="display h-lg" data-up>Kako do<br />Tomine priče.</h2>
+        <p class="cond lead" data-up>Pečenjevce je na sedam kilometara od Leskovca, na putu ka Nišu. Pogledajte kratak video sa putem do nas ili otvorite mapu i krenite.</p>
+        <dl class="where__info cond" data-up>
+          <div><dt>Adresa</dt><dd>Pečenjevce bb, 16251 Pečenjevce</dd></div>
+          <div><dt>Od Leskovca</dt><dd>7 km, put ka Nišu</dd></div>
+          <div><dt>Rezervacije</dt><dd><a href="tel:+38162799300">062 799 300</a></dd></div>
+        </dl>
+        <div class="where__actions" data-up>
+          <a class="btn btn--yellow btn--lg" href="https://maps.google.com/?q=Tomina+pri%C4%8Da+Pe%C4%8Denjevce" target="_blank" rel="noopener">Gde se nalazimo <span class="arrow">↗</span></a>
+          <a class="btn btn--line btn--lg" href="https://youtu.be/XfJQR0SlCd0" target="_blank" rel="noopener">Kako do nas <span class="arrow">▶</span></a>
+        </div>
+      </div>
+      <a class="where__video" href="https://youtu.be/XfJQR0SlCd0" target="_blank" rel="noopener" aria-label="Pogledajte video: kako do Tomine priče" data-up>
+        <img src="assets/img/v4/sala-toma-2.jpg" alt="Sala restorana sa fotografijama Tome Zdravkovića" />
+        <span class="where__shade"></span>
+        <span class="where__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>
+        <span class="where__label cond">Video · Put do Tomine priče</span>
+      </a>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="kontakt">
+      <div class="cta__row">
+        <h2 class="display cta__word" data-up>Vaš sto</h2>
+        <figure class="cta__pic" data-up><img src="assets/img/hero-pljeskavica.jpg" alt="Pljeskavica ispred velike fotografije Tome Zdravkovića" /></figure>
+        <h2 class="display cta__word" data-up>vas čeka</h2>
+      </div>
+      <div class="cta__info cond">
+        <a href="https://maps.google.com/?q=Tomina+pri%C4%8Da+Pe%C4%8Denjevce" target="_blank" rel="noopener"><strong>Adresa</strong>Pečenjevce bb, 16251</a>
+        <a href="tel:+38162799300"><strong>Rezervacije</strong>062 799 300</a>
+        <a href="mailto:tominaprica@gmail.com"><strong>Imejl</strong>tominaprica@gmail.com</a>
+        <a href="https://youtu.be/XfJQR0SlCd0" target="_blank" rel="noopener"><strong>Put do nas</strong>7 km od Leskovca, ka Nišu</a>
+      </div>
+      <a class="btn btn--dark" href="tel:+38162799300">Rezerviši sto <span class="arrow">→</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="display footer__mark">Tomina priča</p>
+    <div class="footer__row cond">
+      <span>Budite deo naše priče</span>
+      <span class="footer__links">
+        <a href="https://www.instagram.com/restoran_tominaprica/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/tominaprica/" target="_blank" rel="noopener">Facebook</a>
+        <a href="tel:+38162799300">062 799 300</a>
+      </span>
+      <span>© 2026 Restoran Tomina priča</span>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
